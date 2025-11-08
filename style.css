@@ -1,0 +1,101 @@
+html{
+    color-scheme: dark;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#main-container{
+    display: flex;
+    background-color:white;
+    width: 600px;
+    height: 400px;
+    align-self: center;
+    justify-self: center;
+    margin-top: 100px;
+    
+    flex-wrap: nowrap;
+}
+#child{
+    order: 0;
+    width: 50%;
+    height: 100%;
+    background-color: blue;
+    transition: transform 2s ease;
+    position: relative;
+    flex-shrink: 0;
+    flex-grow: 0;
+}
+.hovered{
+    transform: translate(10%);
+}
+
+#btn-test{
+    margin-top: 200px;
+    margin-left: 50px;
+    width: 40%;
+    display: inline-block;
+}
+#text{
+    display: none;
+    width: 45%;
+    height: 100%;
+    border: 1px solid black;
+}
+.textdisplayed{
+    display: block !important;
+}
+.textdisplayed{
+    display: block !important;
+}
+.inlinedisplay{
+    display: none !important;
+
+}
+.textundisplayed{
+    display: none !important;
+}
+#text-two{
+    order: 2;
+    display: none;
+}
+.enters{
+    border: 0.5px solid black;
+    background-color: white;
+    width: 70%;
+    height: 22px;
+    color: black;
+    font-size: 12px;
+}
+#login{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    align-items: center;
+    justify-content: center;
+}
+#log{
+    border: 0.5px solid black;
+    background-color: white;
+    width: 70%; 
+    height: 34px;
+    width: 102px;
+    margin-top: 23px;
+    border-radius: 14px;
+    color: black;
+}
+#log:hover{
+    background-color: blue;
+}
+#logtext{
+    margin-top: 60px;
+    align-self: center;
+    justify-self: center;
+    font-family: Arial, Helvetica, sans-serif
+}
+#readylogs{
+    width: 100%;
+    height: 30px;
+    border: 1px solid black;
+}
